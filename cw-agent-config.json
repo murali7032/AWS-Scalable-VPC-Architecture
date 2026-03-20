@@ -1,0 +1,10 @@
+{
+    "metrics": {
+      "namespace": "EC2/Custom",
+      "metrics_collected": {
+        "cpu": {},
+        "mem": {},
+        "disk": {}
+      }
+    }
+}
